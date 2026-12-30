@@ -3,13 +3,15 @@
 | Folder | What goes in it |
 |---|---|
 | [`ideas/`](ideas) | Every new idea, however rough. One `.md` file per idea. |
+| [`ideas/structures/`](ideas/structures) | Places in the world: the ones already in the game, and ideas for new ones. |
+| [`ideas/journey/`](ideas/journey) | What the player does, from the first day to the end. |
 | [`accepted/`](accepted) | Ideas we want to make, planned in more detail. |
 | [`discarded/`](discarded) | Ideas we decided against, with the reason. |
 | [`mods/`](mods) | The mods themselves, one folder each. |
 
 ## How an idea moves
 
-1. Copy [`ideas/_template.md`](ideas/_template.md) to `ideas/<name>.md` and fill in what you know.
+1. Copy [`ideas/_template.md`](ideas/_template.md) to `ideas/<name>.md` and fill in what you know. Structures go in `ideas/structures/`, and goals or steps for the player in `ideas/journey/`.
 2. If we want it, move the file to `accepted/` and fill in the plan.
 3. If we don't, move it to `discarded/` and write down why.
 
