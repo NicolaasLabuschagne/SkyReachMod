@@ -1,0 +1,4 @@
+{"required": false, "minVersion": "0.8.5", "package": "skyreach.compat", "compatibilityLevel": "JAVA_21",
+ "mixins": ["TraderSpawnMixin", "YakSpawnMixin", "FlightHeightMixin", "LandHeightMixin"],
+ "client": ["JourneyMapChunkMixin", "JourneyMapSnapshotMixin"],
+ "injectors": {"defaultRequire": 0}}

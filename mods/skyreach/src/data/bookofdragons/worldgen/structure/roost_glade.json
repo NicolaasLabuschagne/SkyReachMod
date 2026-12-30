@@ -1,0 +1,9 @@
+{
+  "type": "skyreach:sky_structure",
+  "biomes": "#bookofdragons:has_roost_glade",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_box",
+  "start_pool": "bookofdragons:roost_glade",
+  "max_slope": 6
+}

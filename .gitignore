@@ -1,0 +1,16 @@
+# build output
+build/
+.gradle/
+dist/
+*.class
+# editors
+.idea/
+*.iml
+.vscode/
+.DS_Store
+# game files: never commit other people's mods, worlds or logs
+*.jar
+!gradle-wrapper.jar
+run/
+logs/
+saves/

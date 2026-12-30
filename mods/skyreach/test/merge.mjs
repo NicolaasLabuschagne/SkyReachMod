@@ -1,0 +1,5 @@
+// Test world = Exosphere's terrain (args: its noise settings dir) + Skyreach's data, with the Lithostitched wrappers applied the way it does in game. args: base dir, skyreach src, out dir
+import fs from 'node:fs';const [,,base,src,out]=process.argv;fs.rmSync(out,{recursive:true,force:true});fs.cpSync(base,out,{recursive:true});fs.cpSync(src,out,{recursive:true});
+const f=out+'/data/minecraft/worldgen/noise_settings/overworld.json',o=JSON.parse(fs.readFileSync(f)),d=src+'/data/skyreach/lithostitched/worldgen_modifier/';
+const put=(x,orig)=>Array.isArray(x)?x.map(v=>put(v,orig)):x&&typeof x==='object'?(x.type==='lithostitched:original_marker'?orig:Object.fromEntries(Object.entries(x).map(([k,v])=>[k,put(v,orig)]))):x;
+for(const n of fs.existsSync(d)?fs.readdirSync(d):[]){const m=JSON.parse(fs.readFileSync(d+n));if(m.type!=='lithostitched:wrap_noise_router')throw new Error(n);o.noise_router[m.target]=put(m.wrapper_function,o.noise_router[m.target]);}fs.writeFileSync(f,JSON.stringify(o));

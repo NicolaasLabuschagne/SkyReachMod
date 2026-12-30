@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "skyreach:sky_port",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 26,
+    "separation": 13,
+    "salt": 734100214,
+    "exclusion_zone": {
+      "other_set": "skyreach:sky_villages",
+      "chunk_count": 3
+    }
+  }
+}

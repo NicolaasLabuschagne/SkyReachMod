@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "skyreach:watchtower",
+      "weight": 3
+    },
+    {
+      "structure": "skyreach:longship",
+      "weight": 3
+    },
+    {
+      "structure": "skyreach:forge",
+      "weight": 3
+    },
+    {
+      "structure": "skyreach:hoard",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 24,
+    "separation": 12,
+    "salt": 734100211,
+    "exclusion_zone": {
+      "other_set": "skyreach:sky_villages",
+      "chunk_count": 3
+    }
+  }
+}

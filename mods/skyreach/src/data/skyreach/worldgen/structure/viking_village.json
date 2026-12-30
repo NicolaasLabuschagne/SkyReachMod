@@ -1,0 +1,26 @@
+{
+  "type": "skyreach:sky_structure",
+  "biomes": "#minecraft:is_overworld",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "skyreach:village/square",
+  "foundation": 3,
+  "max_slope": 5,
+  "surround": [
+    "skyreach:village/hall",
+    "skyreach:village/smithy",
+    "skyreach:village/landing",
+    "skyreach:village/house",
+    "skyreach:village/house",
+    "skyreach:village/pen",
+    "skyreach:village/house",
+    "skyreach:village/farm",
+    "skyreach:village/lookout",
+    "skyreach:village/house",
+    "skyreach:village/racks",
+    "skyreach:village/house"
+  ],
+  "min_surround": 7,
+  "path": "skyreach:village/path"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "skyreach:rich_coal",
+    "skyreach:rich_iron",
+    "skyreach:rich_copper",
+    "skyreach:rich_gold",
+    "skyreach:rich_redstone",
+    "skyreach:rich_lapis",
+    "skyreach:rich_diamond",
+    "skyreach:rich_emerald"
+  ],
+  "step": "underground_ores"
+}
